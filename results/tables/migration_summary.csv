@@ -1,0 +1,4 @@
+Dataset,Tables,MySQL_Rows,MongoDB_Docs,NOT_NULL_Rules,Indexes,All_Parity_PASS
+sakila,16,47268,47268,73,38,True
+northwind,20,511,511,40,41,True
+tpch,8,86805,86805,59,17,True

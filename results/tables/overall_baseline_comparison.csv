@@ -1,0 +1,5 @@
+Rewriter Mode,Total Queries,Rewrite Accuracy (%),Result Equivalence (%),Unsupported (%),Avg. Latency (ms)
+MySQL Native (Reference),45,100.0,100.0,0.0,2.91
+Rule-Only Translator,45,73.3,73.3,26.7,14.3
+LLM-Only (Local Qwen2.5-Coder),45,100.0,62.2,0.0,23.46
+Hybrid (Rule + Local LLM),45,100.0,95.6,0.0,12.41

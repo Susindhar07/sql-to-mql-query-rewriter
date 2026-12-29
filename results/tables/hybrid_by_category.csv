@@ -1,0 +1,5 @@
+Category,Queries,Rewrite_Acc_Pct,Equivalence_Pct,Avg_MySQL_ms,Avg_MongoDB8_ms
+Filter,12,100.0,100.0,0.97,3.42
+Aggregation,9,100.0,100.0,9.05,8.04
+Join,12,100.0,100.0,0.76,29.94
+Complex,12,100.0,83.3,2.05,7.15
